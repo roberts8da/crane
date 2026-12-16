@@ -11,6 +11,6 @@ RUN npm install --omit=dev && npm cache clean --force
 
 COPY . .
 
-EXPOSE 80
+EXPOSE 3000
 
 CMD ["node", "--max-old-space-size=32", "--expose-gc", "index.js"]
